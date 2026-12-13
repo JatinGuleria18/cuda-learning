@@ -65,6 +65,7 @@ int main(){
     		}
     		cout << "\n";
 	}
-cudaFree(d_in);
-cudaFree(d_out);
+cudaFree(in_d);
+cudaFree(out_d);
 return 0;
+}
